@@ -1,0 +1,10 @@
+.env
+**/.env
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.streamlit/secrets.toml
+streamlit-chat/data/chroma/
+streamlit-chat/data/*.duckdb
+streamlit-chat/data/*.duckdb.wal

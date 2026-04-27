@@ -1,0 +1,24 @@
+Ata Ficticia de Reuniao
+Titulo: Reuniao de tratativa de desvios no refino de oleo de soja
+Data: 2026-04-18
+Participantes: Laboratorio industrial, producao, qualidade e manutencao
+
+Pauta
+Avaliar desvios recentes de acidez, cor e fosforo residual observados em lotes do refino de oleo de soja, com definicao de acoes de acompanhamento para a semana operacional.
+
+Resumo das discussoes
+O laboratorio apresentou tendencia de aumento no tempo de resposta das analises de acidez durante o segundo turno. A equipe de producao informou que houve ajustes frequentes na dosagem de neutralizante e pequenas paradas para limpeza de filtros.
+
+Foi observado que dois lotes ficaram proximos do limite superior de cor, exigindo nova coleta antes da liberacao. A qualidade solicitou maior detalhamento das observacoes registradas pelos tecnicos, principalmente quando houver alteracao de temperatura, vazao ou dosagem no processo.
+
+Decisoes
+1. Priorizar analises de acidez e fosforo residual para lotes em tanque de liberacao.
+2. Registrar no sistema qualquer ajuste operacional ocorrido ate duas horas antes da coleta.
+3. Criar alerta interno quando uma amostra permanecer em status pendente por mais de quatro horas.
+4. Revisar a rotina de limpeza dos filtros antes do fechamento da proxima semana.
+
+Pendencias
+A manutencao deve confirmar disponibilidade de sobressalentes para sensores de temperatura. O laboratorio deve consolidar os resultados da semana em uma planilha de acompanhamento e indicar os lotes com maior risco de retrabalho.
+
+Encaminhamento
+Nova reuniao sera realizada apos a rodada de verificacao dos lotes em acompanhamento. O objetivo e validar se a reducao de pendencias analiticas melhorou a velocidade de liberacao sem aumentar risco de nao conformidade.

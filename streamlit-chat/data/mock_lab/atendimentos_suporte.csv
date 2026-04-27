@@ -1,0 +1,9 @@
+ocorrencia_id,aberto_em,setor_solicitante,planta,categoria,descricao_resumida,prioridade,status,responsavel,encerrado_em,impacto
+LAB-3001,2026-04-01 06:48,Recebimento de graos,Rondonopolis,Instrumentacao,Balanca de recepcao com desvio de leitura,Alta,Resolvido,Bruna Metrologia,2026-04-01 07:20,Risco de classificacao incorreta da materia-prima
+LAB-3002,2026-04-01 08:22,Controle de processo,Rondonopolis,Metodo,Inconsistencia no branco da titulacao de acidez,Alta,Em tratativa,Caio Qualidade,,Impacta a liberacao de oleo bruto
+LAB-3003,2026-04-01 10:05,Extracao por solvente,Lucas do Rio Verde,Seguranca,Alarme de hexano acima do esperado na area de micela,Critica,Escalado,Marcos SSMA,,Risco operacional e parada parcial da linha
+LAB-3004,2026-04-01 13:30,Refino,Lucas do Rio Verde,Sistema,Integracao do LIMS sem retorno de laudos,Alta,Em tratativa,Paula TI,,Atraso na liberacao dos lotes refinados
+LAB-3005,2026-04-02 07:12,Utilidades,Uberlandia,Equipamento,Oscilacao de vapor afetando a tostagem da farinha,Alta,Resolvido,Ricardo Manutencao,2026-04-02 08:10,Desvio de processo com impacto em atividade ureasica
+LAB-3006,2026-04-02 08:55,Controle de qualidade,Uberlandia,Instrumentacao,Colorimetro Lovibond aguardando calibracao,Media,Resolvido,Bruna Metrologia,2026-04-02 09:40,Risco moderado na liberacao do oleo branqueado
+LAB-3007,2026-04-02 10:26,Expedicao,Uberlandia,Logistica,Amostras de contraprova nao encaminhadas ao arquivo frio,Media,Em tratativa,Diego Logistica,,Compromete rastreabilidade de lotes
+LAB-3008,2026-04-02 11:40,Refino,Uberlandia,Processo,Temperatura de desodorizacao abaixo da meta,Alta,Escalado,Elaine Processo,,Pode elevar acidez e reduzir estabilidade oxidativa

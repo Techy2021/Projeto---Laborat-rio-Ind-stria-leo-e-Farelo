@@ -1,0 +1,30 @@
+Procedimento Operacional Ficticio
+Titulo: Controle de umidade do farelo de soja na expedicao
+Codigo: POP-LAB-014
+Versao: 1.0
+Area: Laboratorio industrial
+
+Objetivo
+Definir a rotina de coleta, preparo e liberacao analitica para amostras de farelo de soja destinadas a expedicao, com foco no controle de umidade e rastreabilidade do lote.
+
+Aplicacao
+Este procedimento se aplica aos lotes de farelo de soja produzidos nas linhas de extracao e enviados para armazenamento ou carregamento rodoviario.
+
+Responsabilidades
+O tecnico de laboratorio deve conferir a identificacao da amostra, registrar horario de coleta, executar a analise de umidade e comunicar desvios ao supervisor de turno. O supervisor deve avaliar bloqueio preventivo quando houver resultado fora da faixa especificada.
+
+Frequencia
+A coleta deve ocorrer a cada duas horas por linha de producao, ou imediatamente apos ajuste relevante no secador, troca de turno, reclamacao operacional ou suspeita de variacao de processo.
+
+Metodo resumido
+1. Conferir o lote, a linha de producao e o ponto de coleta.
+2. Homogeneizar a amostra recebida antes da pesagem.
+3. Registrar massa inicial, condicao do equipamento e responsavel pela analise.
+4. Executar a determinacao de umidade conforme metodo interno validado.
+5. Registrar resultado no sistema e comparar com a faixa de especificacao vigente.
+
+Criterios de atencao
+Resultados acima da faixa especificada devem gerar ocorrencia de laboratorio, retencao temporaria do lote e comunicacao ao painel de operacao. Resultados proximos ao limite devem ser acompanhados por nova coleta de confirmacao.
+
+Registros
+Todos os resultados devem conter amostra, lote, data de coleta, horario de liberacao, tecnico responsavel, equipamento utilizado e observacoes de processo.

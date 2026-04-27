@@ -1,0 +1,28 @@
+FAQ Ficticio
+Titulo: Perguntas frequentes sobre liberacao de lotes de oleo de soja
+Area: Laboratorio industrial e qualidade
+Versao: 1.0
+
+1. Quando um lote pode ser liberado?
+Um lote pode ser liberado quando todas as analises obrigatorias estiverem concluidas, os resultados estiverem dentro da faixa de especificacao e nao houver ocorrencia critica aberta relacionada ao tanque, linha de processo ou identificacao da amostra.
+
+2. Quais parametros devem ser avaliados antes da liberacao?
+Os parametros dependem da etapa do processo, mas normalmente incluem acidez, umidade, cor, fosforo residual, impurezas e estabilidade. Para lotes de farelo, a umidade e a rastreabilidade da coleta recebem atencao especial.
+
+3. O que fazer quando um resultado fica proximo do limite?
+Quando um resultado esta proximo do limite de especificacao, o laboratorio deve registrar observacao tecnica, comunicar o supervisor de turno e solicitar uma coleta de confirmacao. A liberacao deve aguardar a avaliacao conjunta entre laboratorio e qualidade.
+
+4. Como tratar resultado nao conforme?
+Um resultado nao conforme deve gerar bloqueio preventivo do lote, abertura ou atualizacao de ocorrencia, revisao do historico operacional e investigacao de causas provaveis. O lote so deve ser liberado apos decisao formal da qualidade.
+
+5. Quais informacoes precisam constar no registro?
+Todo registro deve conter lote, amostra, produto, etapa do processo, data e horario de coleta, tecnico responsavel, equipamento utilizado, resultado, unidade de medida, faixa de especificacao e observacao quando houver desvio.
+
+6. Quando o laboratorio deve acionar a producao?
+A producao deve ser acionada quando houver atraso relevante na liberacao, resultado fora da faixa, tendencia de piora em parametros criticos, suspeita de falha de coleta ou necessidade de ajuste operacional antes de nova amostragem.
+
+7. O que caracteriza prioridade alta?
+Prioridade alta ocorre quando o atraso ou desvio pode impactar expedicao, carregamento, seguranca do produto, continuidade operacional ou retrabalho em tanque. Nesses casos, a amostra deve ser tratada antes das rotinas de baixa criticidade.
+
+8. Como registrar uma decisao de liberacao excepcional?
+Toda liberacao excepcional deve indicar responsavel pela decisao, justificativa tecnica, riscos avaliados, acoes de acompanhamento e prazo para nova verificacao. A decisao deve ficar rastreavel para auditoria interna.

@@ -1,0 +1,12 @@
+resultado_id,amostra_id,lote_id,produto,parametro,resultado,unidade_medida,faixa_especificacao,data_liberacao,turnaround_horas,equipamento,status_conformidade,observacao
+RES-IND-9001,AMS-2026-0001,LOT-SJ-260401-01,Soja laminada,Impurezas,1.8,%,max 2.0,2026-04-01 07:02,0.78,Peneira vibratoria,Conforme,Liberado para condicionamento
+RES-IND-9002,AMS-2026-0002,LOT-SJ-260401-01,Torta de soja,Umidade,11.6,%,10.5-12.5,2026-04-01 08:11,0.52,Estufa analitica,Conforme,Umidade dentro da faixa operacional
+RES-IND-9003,AMS-2026-0003,LOT-SJ-260401-02,Oleos brutos,Acidez,1.42,% oleico,max 1.80,2026-04-01 10:00,0.92,Titulador automatico,Conforme,Lote apto para degomagem
+RES-IND-9004,AMS-2026-0004,LOT-SJ-260401-02,Oleos brutos,Indice de peroxido,6.9,meq O2/kg,max 6.0,2026-04-01 10:37,1.32,Titulador automatico,Nao conforme,Reavaliar tempo de residencia e oxidacao
+RES-IND-9005,AMS-2026-0005,LOT-SJ-260401-03,Micela,Hexano residual,312,ppm,max 350,2026-04-01 12:04,0.90,Cromatografo GC,Conforme,Nivel seguro para etapa seguinte
+RES-IND-9006,AMS-2026-0006,LOT-SJ-260401-03,Oleo degomado,Fosforo,21,mg/kg,max 30,2026-04-01 13:31,0.77,ICP OES,Conforme,Degomagem eficiente
+RES-IND-9007,AMS-2026-0007,LOT-SJ-260402-01,Oleo neutralizado,Acidez,0.18,% oleico,max 0.25,2026-04-02 07:08,0.80,Titulador automatico,Conforme,Pronto para branqueamento
+RES-IND-9008,AMS-2026-0008,LOT-SJ-260402-01,Oleo branqueado,Cor Lovibond,2.9,red,max 3.2,2026-04-02 08:26,0.85,Colorimetro Lovibond,Conforme,Cor dentro da meta
+RES-IND-9009,AMS-2026-0009,LOT-SJ-260402-02,Farinha desengordurada,Proteina,47.4,%,min 46.5,2026-04-02 09:03,0.88,NIR industrial,Conforme,Produto apto para expedicao
+RES-IND-9010,AMS-2026-0010,LOT-SJ-260402-02,Farinha desengordurada,Atividade ureasica,0.32,pH,max 0.20,2026-04-02 10:42,1.28,Banho termostatizado,Nao conforme,Rever tostagem e inativacao enzimatica
+RES-IND-9011,AMS-2026-0011,LOT-SJ-260402-03,Oleo refinado,Indice de iodo,129.5,g I2/100g,124-139,2026-04-02 11:54,0.82,Titulador automatico,Conforme,Perfil esperado para o lote

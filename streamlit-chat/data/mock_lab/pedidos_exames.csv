@@ -1,0 +1,13 @@
+amostra_id,lote_id,planta,linha_extracao,etapa_processo,produto,origem_soja,data_coleta,turno,responsavel_coleta,tipo_analise,status_analise,prioridade,temperatura_c,umidade_pct
+AMS-2026-0001,LOT-SJ-260401-01,Rondonopolis,Extratora 1,Preparacao do grao,Soja laminada,Mato Grosso,2026-04-01 06:15,A,Ana Paula Neris,Fisico-quimica,Concluida,Alta,28.4,10.8
+AMS-2026-0002,LOT-SJ-260401-01,Rondonopolis,Extratora 1,Condicionamento,Torta de soja,Mato Grosso,2026-04-01 07:40,A,Bruno Teles,Umidade,Concluida,Media,64.2,11.6
+AMS-2026-0003,LOT-SJ-260401-02,Rondonopolis,Prensa 2,Prensagem,Oleos brutos,Mato Grosso do Sul,2026-04-01 09:05,A,Carla Mendes,Acidez,Concluida,Alta,58.1,0.4
+AMS-2026-0004,LOT-SJ-260401-02,Rondonopolis,Prensa 2,Prensagem,Oleos brutos,Mato Grosso do Sul,2026-04-01 09:18,A,Diego Lima,Indice de peroxido,Em analise,Alta,57.6,0.3
+AMS-2026-0005,LOT-SJ-260401-03,Lucas do Rio Verde,Extratora 3,Extracao por solvente,Micela,Mato Grosso,2026-04-01 11:10,B,Elaine Rocha,Hexano residual,Concluida,Critica,61.8,0.2
+AMS-2026-0006,LOT-SJ-260401-03,Lucas do Rio Verde,Extratora 3,Destilacao,Oleo degomado,Mato Grosso,2026-04-01 12:45,B,Felipe Costa,Fosforo,Concluida,Alta,92.0,0.1
+AMS-2026-0007,LOT-SJ-260402-01,Lucas do Rio Verde,Refino 1,Neutralizacao,Oleo neutralizado,Goias,2026-04-02 06:20,A,Gabriela Araujo,Acidez,Concluida,Alta,88.6,0.1
+AMS-2026-0008,LOT-SJ-260402-01,Lucas do Rio Verde,Refino 1,Branqueamento,Oleo branqueado,Goias,2026-04-02 07:35,A,Henrique Prado,Cor Lovibond,Em analise,Media,96.4,0.1
+AMS-2026-0009,LOT-SJ-260402-02,Uberlandia,Extratora 2,Extracao por solvente,Farinha desengordurada,Minas Gerais,2026-04-02 08:10,A,Isabela Freire,Proteina,Concluida,Media,54.0,11.9
+AMS-2026-0010,LOT-SJ-260402-02,Uberlandia,Extratora 2,Tostagem,Farinha desengordurada,Minas Gerais,2026-04-02 09:25,A,Joao Pires,Atividade ureasica,Pendente,Alta,102.5,10.7
+AMS-2026-0011,LOT-SJ-260402-03,Uberlandia,Refino 2,Desodorizacao,Oleo refinado,Parana,2026-04-02 11:05,B,Karina Lopes,Indice de iodo,Concluida,Media,184.0,0.1
+AMS-2026-0012,LOT-SJ-260402-03,Uberlandia,Refino 2,Desodorizacao,Oleo refinado,Parana,2026-04-02 11:22,B,Luciano Matos,Estabilidade oxidativa,Cancelada,Baixa,183.4,0.1
